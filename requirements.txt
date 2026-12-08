@@ -1,0 +1,14 @@
+# Fleet Repair Prediction — MLOps Final Project
+# Pinned dependencies
+pandas==2.2.2
+numpy==1.26.4
+scikit-learn==1.5.1
+mlflow==2.15.1
+fastapi==0.112.0
+uvicorn==0.30.6
+pydantic==2.8.2
+pytest==8.3.2
+great-expectations==0.18.15
+dvc==3.51.2
+joblib==1.4.2
+python-multipart==0.0.9
